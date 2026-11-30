@@ -28,14 +28,19 @@ This sample demonstrates how to customize editing within a Syncfusion [Blazor Da
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `GridEditTemplateWithTimePicker.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd EJ2-DataGrid-BlazorServer-GridEdit-EditTemplate-TimePicker
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
